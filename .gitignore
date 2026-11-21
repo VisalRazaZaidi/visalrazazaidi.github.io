@@ -1,0 +1,4 @@
+.hallmark/
+.qa/
+node_modules/
+*.log
